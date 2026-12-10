@@ -1,0 +1,17 @@
+JAVA – SECTION A: BASIC PREFIX SUM (TASKS 1–8)
+
+This ZIP contains 8 separate beginner-friendly Java programs.
+Each task folder contains Main.java, README.txt (sample output and short explanation).
+
+How to run:
+1. Extract the ZIP.
+2. Open one task folder in VS Code.
+3. Open Main.java and run it.
+4. Run each task separately because every file uses the class name Main.
+
+Notes:
+- Array indexes start from 0.
+- Task 3 and Task 4 use K as an array index.
+- Task 5 and Task 6 use K as the number of elements.
+- Task 7 demonstrates one range query (L = 1, R = 3).
+- Task 8 updates an element, rebuilds prefix sums, and answers a range query.
